@@ -1,5 +1,5 @@
 ## Az ötlet egy mondatban
-A HUNMovie segít az embereknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat, azok nemzetközi megjelenési dátumait és a magyarországi tervezett mozibemutatókat.
+A HUNMovie egy olyan weboldal amely segít az embereknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat, azok nemzetközi megjelenési dátumait és a magyarországi tervezett mozibemutatókat.
 
 ## Kinek szól
 - Felhasználói csoport: Mindenkinek akik mziba szeretnének majd menni és kíváncsiak rá melyik film mikor jelenik meg.
