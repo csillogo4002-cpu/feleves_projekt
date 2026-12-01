@@ -1,6 +1,5 @@
 # HUNMovie: 
-<br/>
-## Segít a film után érdeklődőknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat és premierdátumokat, amikor új filmekről szeretnének tájékozódni.
+<br/>## Segít a film után érdeklődőknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat és premierdátumokat, amikor új filmekről szeretnének tájékozódni.
 <br/>
 Hallgató: Derzsy Ajsa 
 <br/>
