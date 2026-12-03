@@ -28,3 +28,5 @@
 
 5. Egyik versenytárs sem oldott meg jól:
     - nem láttam ilyen közös problémát rajtuk
+
+    
