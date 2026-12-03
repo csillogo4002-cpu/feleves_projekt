@@ -5,11 +5,11 @@ Hallgató: Derzsy Ajsa
 <br/>
 Platform: reszponzív web
 <br/>
-Figma tervfájl: --
+Figma tervfájl: https://www.figma.com/board/WIeGGwRjaHTRQLpsHvwVoQ/HUNMovie?node-id=0-1&t=7XuJ4owK8keBnqlZ-1
 <br/>
 FigJam kutatási tábla: https://www.figma.com/board/WIeGGwRjaHTRQLpsHvwVoQ/HUNMovie?node-id=0-1&t=kg3gPN6BG2TIBkly-1
 <br/>
-Prototípus: <link, a 6. lépésből>
+Prototípus: --
 
 ## Az ötlet egy mondatban
 A HUNMovie segít a film után érdeklődőknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat és premierdátumokat, amikor új filmekről szeretnének tájékozódni.
