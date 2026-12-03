@@ -11,7 +11,7 @@ Platform: reszponzív web
 <br/>
 Figma tervfájl: https://www.figma.com/board/WIeGGwRjaHTRQLpsHvwVoQ/HUNMovie?node-id=0-1&t=7XuJ4owK8keBnqlZ-1
 <br/>
-FigJam kutatási tábla: https://www.figma.com/board/WIeGGwRjaHTRQLpsHvwVoQ/HUNMovie?node-id=0-1&t=kg3gPN6BG2TIBkly-1
+FigJam kutatási tábla: https://www.figma.com/board/puq7W9vBEb2XLKDrOngu46/FigJam-kutat%C3%A1si-t%C3%A1bla?node-id=0-1&t=bcLBHyvdDq2Ejmj3-1
 <br/>
 Prototípus: --
 
