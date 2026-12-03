@@ -1,7 +1,7 @@
 # HUNMovie:
 ### Segít a film után érdeklődőknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat és premierdátumokat, amikor új filmekről szeretnének tájékozódni.
 
-![hunmovie borito](02-research/img/film_borito.jpg)<img src="02-research/img/film_borito.jpg" alt="hunmovie borito" width="300">
+![hunmovie borito](02-research/img/film_borito.jpg <img src="02-research/img/film_borito.jpg" alt="hunmovie borito" width="300">)
 <br/>
 Hallgató: Derzsy Ajsa 
 <br/>
