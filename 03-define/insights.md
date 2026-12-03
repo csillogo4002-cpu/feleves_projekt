@@ -2,15 +2,15 @@
 
 ## 1. insight – Az információk több helyen találhatók
 
-Azt láttuk, hogy a résztvevők egy része több különböző platformon és forrásból tájékozódik a közelgő filmekről (2/3 résztvevő: P1, P3), mert a közösségi média, a videómegosztók, a weboldalak és más információforrások nem feltétlenül biztosítanak minden szükséges adatot egy helyen, ezért a tervnek átlátható módon kell összegyűjtenie a filmekkel kapcsolatos legfontosabb információkat.
+A résztvevők egy része több különböző platformon és forrásból tájékozódik a közelgő filmekről (2/3 résztvevő: P1, P3), mert a közösségi média, a videómegosztók, a weboldalak és más információforrások nem feltétlenül biztosítanak minden szükséges adatot egy helyen, ezért a tervnek átlátható módon kell összegyűjtenie a filmekkel kapcsolatos legfontosabb információkat.
 
 ## 2. insight – A premierdátumok megbízhatósága fontos
 
-Azt láttuk, hogy a résztvevők közül ketten már találkoztak eltérő vagy nehezen ellenőrizhető magyarországi premierdátumokkal (2/3 résztvevő: P1, P3), mert a különböző forrásokban szereplő információk nem mindig egyeznek, ezért a tervnek egyértelmű, ellenőrizhető és pontos premierdátumokat kell megjelenítenie.
+A résztvevők közül ketten már találkoztak eltérő vagy nehezen ellenőrizhető magyarországi premierdátumokkal (2/3 résztvevő: P1, P3), mert a különböző forrásokban szereplő információk nem mindig egyeznek, ezért a tervnek egyértelmű, ellenőrizhető és pontos premierdátumokat kell megjelenítenie.
 
 ## 3. insight – A filmválasztást a tartalmi információk segítik
 
-Azt láttuk, hogy mindhárom résztvevő számára fontosak a filmválasztást segítő információk, de eltérő szempontokat részesítenek előnyben (3/3 résztvevő: P1, P2, P3), mert P1 a rendezőt, a színészeket és a műfajt, P2 a szereplőket, a szinkronhangokat és a rendezőt, P3 pedig elsősorban az előzetest és a történet leírását tartja fontosnak, ezért a tervnek könnyen áttekinthető filmadatokat és informatív, a filmet korrektül bemutató előzeteseket kell biztosítania.
+Mindhárom résztvevő számára fontosak a filmválasztást segítő információk, de eltérő szempontokat részesítenek előnyben (3/3 résztvevő: P1, P2, P3), mert P1 a rendezőt, a színészeket és a műfajt, P2 a szereplőket, a szinkronhangokat és a rendezőt, P3 pedig elsősorban az előzetest és a történet leírását tartja fontosnak, ezért a tervnek könnyen áttekinthető filmadatokat és informatív, a filmet korrektül bemutató előzeteseket kell biztosítania.
 
 # Az eredeti hipotézisem értékelése
 
