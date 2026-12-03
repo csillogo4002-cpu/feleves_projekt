@@ -1,7 +1,7 @@
 # HUNMovie:
 ### Segít a film után érdeklődőknek, hogy egy helyen megtalálják a közelgő filmekkel kapcsolatos információkat és premierdátumokat, amikor új filmekről szeretnének tájékozódni.
 
-![hunmovie borito](img/film_borito.jpg)
+![hunmovie borito](C:\Users\Ajsa\Desktop\METU_\Egyetem file-ok\feleves_projekt\02-research\img)
 <br/>
 Hallgató: Derzsy Ajsa 
 <br/>
